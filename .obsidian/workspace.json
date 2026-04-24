@@ -1,0 +1,203 @@
+{
+  "main": {
+    "id": "70b0b58119b9592b",
+    "type": "split",
+    "children": [
+      {
+        "id": "ee9189ce0a2335c0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6ec32095f397744b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "10_Technical_Specs/Autonomous_AI_Agents/Autonomous_AI_Agents_Overview.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Autonomous_AI_Agents_Overview"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "481e0bd724f4f4ab",
+    "type": "split",
+    "children": [
+      {
+        "id": "c95315a1fa14bb8c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "33d60f4dbb63cf50",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2322cafe275e23df",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7dd2993e435eeb4d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 246.5
+  },
+  "right": {
+    "id": "45e1963570833e6d",
+    "type": "split",
+    "children": [
+      {
+        "id": "2221411270859f90",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "777d54e1b69f28ed",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "10_Technical_Specs/Autonomous_AI_Agents/Autonomous_AI_Agents_Overview.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Autonomous_AI_Agents_Overview"
+            }
+          },
+          {
+            "id": "3d6a20b792bbc72d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "10_Technical_Specs/Autonomous_AI_Agents/Autonomous_AI_Agents_Overview.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Autonomous_AI_Agents_Overview"
+            }
+          },
+          {
+            "id": "5eb81acfe18ab9a2",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3adea728a1e176a6",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "30aa502e26ff02e5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "10_Technical_Specs/Autonomous_AI_Agents/Autonomous_AI_Agents_Overview.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Autonomous_AI_Agents_Overview"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "6ec32095f397744b",
+  "lastOpenFiles": [
+    "00_Index/Global_MOC.md",
+    "10_Technical_Specs/Autonomous_AI_Agents/Autonomous_AI_Agents_Overview.md",
+    "40_Development/Autonomous_AI_Agents/Prompt_Engineering_for_Agents.md",
+    "00_Index/Autonomous_AI_Agents_MOC.md",
+    "Welcome.md",
+    "40_Development/Autonomous_AI_Agents",
+    "40_Development",
+    "30_Architecture/Autonomous_AI_Agents",
+    "30_Architecture",
+    "20_Comparisons/Autonomous_AI_Agents",
+    "20_Comparisons",
+    "10_Technical_Specs/Autonomous_AI_Agents",
+    "10_Technical_Specs",
+    "00_Index"
+  ]
+}
